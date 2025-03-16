@@ -210,7 +210,7 @@ export default Loading
 
 `update` 폴더의 `[id]` 폴더 안에 새로운 파일인 `form.js`를 만듭니다.
 
-![](./images/rsc-update-1.jpg)
+![](https://github.com/moseskim/nextjs-book-fullstack-app-folder-v2/blob/master/images/wiki/rsc-update-1.jpg)
 
 여기에 `page.js` 코드를 모두 이동하고, 이동한 뒤 `page.js`에는 다음 코드를 작성합니다.
 
@@ -315,7 +315,7 @@ export default UpdateItem
 
 `loading.js`을 만들고 다음 코드를 작성합니다.
 
-![](./images/rsc-update-2.jpg)
+![](https://github.com/moseskim/nextjs-book-fullstack-app-folder-v2/blob/master/images/wiki/rsc-update-2.jpg)
 
 ```javascript
 // app/item/update/[id]/loading.js
