@@ -30,7 +30,7 @@ const ReadSingleItem = async(context) => {
 
 준비를 마쳤습니다. 다음은 삭제 페이지입니다. `delete` 폴더 안의 `[id]` 폴더에 새로운 파일인 `form.js`를 만듭니다.
 
-![](./images/rsc-delete-1.jpg)
+![](https://github.com/moseskim/nextjs-book-fullstack-app-folder-v2/blob/master/images/wiki/rsc-delete-1.jpg)
 
 이 `form.js`에 `page.js`의 삭제 페이지 코드를 모두 이동합니다
 
@@ -191,7 +191,7 @@ export default DeleteItem
 
 Next.js의 App 라우터의 React 서버 컴포넌트에서는 `loading.js`이라는 파일을 같은 폴더 안에 만들면 그것을 로딩으로서 사용합니다. `loading.js`를 만듭니다.
 
-![](./images/rsc-delete-2.jpg)
+![](https://github.com/moseskim/nextjs-book-fullstack-app-folder-v2/blob/master/images/wiki/rsc-delete-2.jpg)
 
 파일에 다음 코드를 작성합니다.
 
